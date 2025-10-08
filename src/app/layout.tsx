@@ -4,6 +4,11 @@ import "./globals.css";
 import { Header } from "../components/header";
 
 
+export const metadata: Metadata = {
+  title: 'Home - Aula Next.js do zero',
+  description: 'Esta é a página inicial do projeto Aula Next.js do zero.',
+}
+
 export default function RootLayout({
   children,
 }: Readonly<{
