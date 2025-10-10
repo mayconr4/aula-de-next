@@ -23,8 +23,7 @@ export default async function PostsPage() {
     return (
         <div className="flex min-h-screen flex-col items-center justify-between p-24">
             <h1 className="text-4xl font-bold">Welcome to the Posts Page</h1>
-            
-            <Button />
+          
             <div>
                 {data.posts.map((post) => (
                     <div key={post.id} className="mb-4 p-4 border rounded shadow">
